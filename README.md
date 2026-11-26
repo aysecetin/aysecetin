@@ -1,51 +1,31 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif"  />
-</div>
+### Hi, I'm Ayşe 👋
 
-###
+I build mobile apps and games end to end: product decisions, interface, code, backend and the store listing.
+Management Information Systems graduate (Pamukkale University, 2026), based in Türkiye.
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=aysecetin.aysecetin&"  />
-</div>
+**Portfolio:** [aysecetin.github.io](https://aysecetin.github.io) · **LinkedIn:** [ayseecetin](https://www.linkedin.com/in/ayseecetin/)
 
-###
+---
 
-<h1 align="center">👩‍💻 Hi I'm Ayşe</h1>
+#### What I've shipped
 
-###
+**[Color Gates Puzzle](https://colorgatespuzzle.com.tr)** · *TypeScript, Next.js, Capacitor, Phaser 3*
+A timed sliding-block puzzle with 10,000 levels. None of them are stored: a seeded generator builds each level from its number and a solver proves it can be cleared before it is shown. I also made a 0.8 MB HTML5 playable ad from the same game logic ([try it](https://colorgatespuzzle.com.tr/playable)), and the leaderboard runs on a Linux server I set up myself.
 
-<p align="left"><br>- 🔭 I’m graduated at management information systems <br>- 📚 I'm currently learning llms<br>- ⚡ 
-I do research in my free time </p>
+**Daily Brew** · *Expo, React Native, TypeScript, SQLite*
+An offline-first habit tracker themed around pour-over coffee. I built the whole app: local SQLite data layer with migrations, background timer and notifications, AdMob with a consent flow, and EAS builds for iOS and Android.
 
-###
+**DisasterAI** · *Python, FastAPI, GeoPandas, Rasterio, Gemini*
+My graduation project, accepted by TÜBİTAK 2209-A. It turns GIS layers for earthquake, landslide and flood risk into a score a non-technical resident can understand, explains why the score is what it is, and routes them on foot to the nearest assembly area.
 
-<h3 align="left">🛠 Language and tools</h3>
+**SürüTakip** · *Django, PostgreSQL, Expo, ESP32*
+A commercial GPS livestock management platform: web panel, mobile app, and firmware for an ESP32 + SIM808 tracker that calls the farmer when an animal leaves its zone.
 
-###
+#### Experience
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" height="40" alt="swift logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" alt="oracle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-</div>
+- **Pro Yıldız Yazılım** · Software Intern · Jul–Aug 2026
+- **NewMind AI** · LLM team intern · retrieval benchmarking, monitoring dashboards, internal tools
 
+#### Tools I use most
 
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=aysecetin&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
+TypeScript · React Native / Expo · Next.js · Python · Django · PostgreSQL / SQLite · Linux servers
