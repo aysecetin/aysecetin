@@ -15,8 +15,8 @@ A timed sliding-block puzzle with 10,000 levels. None of them are stored: a seed
 **Daily Brew** · *Expo, React Native, TypeScript, SQLite*
 An offline-first habit tracker themed around pour-over coffee. I built the whole app: local SQLite data layer with migrations, background timer and notifications, AdMob with a consent flow, and EAS builds for iOS and Android.
 
-**DisasterAI** · *Python, FastAPI, GeoPandas, Rasterio, Gemini*
-My graduation project, accepted by TÜBİTAK 2209-A. It turns GIS layers for earthquake, landslide and flood risk into a score a non-technical resident can understand, explains why the score is what it is, and routes them on foot to the nearest assembly area.
+**[DisasterAI](https://github.com/aysecetin/DisasterAI)** · *Python, FastAPI, GeoPandas, React, QLoRA*
+My graduation project, supported by TÜBİTAK 2209-A. It turns GIS layers for earthquake, landslide and flood risk into a score a non-technical resident can understand, explains why the score is what it is, and routes them on foot to the nearest assembly area. The assistant runs offline on a Turkish Llama 8B model I fine-tuned with QLoRA.
 
 **SürüTakip** · *Django, PostgreSQL, Expo, ESP32*
 A commercial GPS livestock management platform: web panel, mobile app, and firmware for an ESP32 + SIM808 tracker that calls the farmer when an animal leaves its zone.
