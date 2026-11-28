@@ -21,6 +21,9 @@ My graduation project, supported by TÜBİTAK 2209-A. It turns GIS layers for ea
 **SürüTakip** · *Django, PostgreSQL, Expo, ESP32*
 A commercial GPS livestock management platform: web panel, mobile app, and firmware for an ESP32 + SIM808 tracker that calls the farmer when an animal leaves its zone.
 
+**[Sanayi Cep](https://github.com/aysecetin/sanayi-cep)** · *React, TypeScript, Node.js* · [live demo](https://otoparca-bul.vercel.app)
+A marketplace and shop-management prototype for auto spare-part shops, built during my Pro Yıldız internship. Every purchase is kept as its own stock batch and sales are costed FIFO, so a shop sees its real margin instead of an average.
+
 #### Experience
 
 - **Pro Yıldız Yazılım** · Software Intern · Jul–Aug 2026
