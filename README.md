@@ -18,9 +18,6 @@ An offline-first habit tracker themed around pour-over coffee. I built the whole
 **[DisasterAI](https://github.com/aysecetin/DisasterAI)** · *Python, FastAPI, GeoPandas, React, QLoRA*
 My graduation project, supported by TÜBİTAK 2209-A. It turns GIS layers for earthquake, landslide and flood risk into a score a non-technical resident can understand, explains why the score is what it is, and routes them on foot to the nearest assembly area. The assistant runs offline on a Turkish Llama 8B model I fine-tuned with QLoRA.
 
-**SürüTakip** · *Django, PostgreSQL, Expo, ESP32*
-A commercial GPS livestock management platform: web panel, mobile app, and firmware for an ESP32 + SIM808 tracker that calls the farmer when an animal leaves its zone.
-
 **[Sanayi Cep](https://github.com/aysecetin/sanayi-cep)** · *React, TypeScript, Node.js* · [live demo](https://otoparca-bul.vercel.app)
 A marketplace and shop-management prototype for auto spare-part shops, built during my Pro Yıldız internship. Every purchase is kept as its own stock batch and sales are costed FIFO, so a shop sees its real margin instead of an average.
 
