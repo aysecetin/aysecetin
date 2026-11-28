@@ -27,7 +27,7 @@ A marketplace and shop-management prototype for auto spare-part shops, built dur
 #### Experience
 
 - **Pro Yıldız Yazılım** · Software Intern · Jul–Aug 2026
-- **NewMind AI** · LLM team intern · retrieval benchmarking, monitoring dashboards, internal tools
+- **NewMind AI** · AI Intern, LLM team · Aug–Sep 2025 · retrieval benchmarking, monitoring dashboards, internal tools
 
 #### Tools I use most
 
