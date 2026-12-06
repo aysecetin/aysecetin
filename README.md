@@ -1,6 +1,7 @@
 ### Hi, I'm Ayşe 👋
 
-I build mobile apps and games end to end: product decisions, interface, code, backend and the store listing.
+I'm a frontend and mobile developer (React, TypeScript, React Native). I build apps end to end: product decisions, interface, code, backend and the store listing. I also make games.
+**Open to junior frontend and React Native roles.**
 Management Information Systems graduate (Pamukkale University, June 2026), based in Türkiye.
 
 **Portfolio:** [aysecetin.github.io](https://aysecetin.github.io) · **LinkedIn:** [ayseecetin](https://www.linkedin.com/in/ayseecetin/)
