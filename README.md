@@ -1,7 +1,7 @@
 ### Hi, I'm Ayşe 👋
 
 I build mobile apps and games end to end: product decisions, interface, code, backend and the store listing.
-Management Information Systems graduate (Pamukkale University, 2026), based in Türkiye.
+Management Information Systems graduate (Pamukkale University, June 2026), based in Türkiye.
 
 **Portfolio:** [aysecetin.github.io](https://aysecetin.github.io) · **LinkedIn:** [ayseecetin](https://www.linkedin.com/in/ayseecetin/)
 
