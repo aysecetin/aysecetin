@@ -15,7 +15,7 @@ A real-time crypto watchlist that stays smooth under a firehose of price updates
 **[Color Gates Puzzle](https://colorgatespuzzle.com.tr)** · *TypeScript, Next.js, Capacitor, Phaser 3* · source is private
 A timed sliding-block puzzle with 10,000 levels. None of them are stored: a seeded generator builds each level from its number and a solver proves it can be cleared before it is shown. I also made a 0.8 MB HTML5 playable ad from the same game logic ([try it](https://colorgatespuzzle.com.tr/playable)), and the leaderboard runs on a Linux server I set up myself.
 
-**[Daily Brew](https://aysecetin.github.io)** · *Expo, React Native, TypeScript, SQLite* · source is private, walkthrough in my portfolio
+**[Daily Brew: Focus & Habits](https://github.com/aysecetin/daily-brew)** · *Expo, React Native, TypeScript, SQLite* · iOS build in App Review · source is private, [showcase here](https://github.com/aysecetin/daily-brew)
 An offline-first habit tracker themed around pour-over coffee. I built the whole app: local SQLite data layer with migrations, background timer and notifications, AdMob with a consent flow, and EAS builds for iOS and Android.
 
 **[DisasterAI](https://github.com/aysecetin/DisasterAI)** · *Python, FastAPI, GeoPandas, React, QLoRA*
