@@ -9,10 +9,13 @@ Management Information Systems graduate (Pamukkale University, 2026), based in T
 
 #### What I've shipped
 
-**[Color Gates Puzzle](https://colorgatespuzzle.com.tr)** · *TypeScript, Next.js, Capacitor, Phaser 3*
+**[Tickstream](https://github.com/aysecetin/tickstream)** · *Next.js 16, React 19, TypeScript, Zustand* · [live demo](https://tickstream-azure.vercel.app)
+A real-time crypto watchlist that stays smooth under a firehose of price updates. I built a naive version first and measured it (8.5–10 FPS at 1000 msg/s on a 6× slowed CPU), then optimized with per-frame batching and per-row subscriptions: 60 FPS and 19–27 ms latency. The README documents the decisions, a failed experiment and the limitations. CI runs 201 tests.
+
+**[Color Gates Puzzle](https://colorgatespuzzle.com.tr)** · *TypeScript, Next.js, Capacitor, Phaser 3* · source is private
 A timed sliding-block puzzle with 10,000 levels. None of them are stored: a seeded generator builds each level from its number and a solver proves it can be cleared before it is shown. I also made a 0.8 MB HTML5 playable ad from the same game logic ([try it](https://colorgatespuzzle.com.tr/playable)), and the leaderboard runs on a Linux server I set up myself.
 
-**Daily Brew** · *Expo, React Native, TypeScript, SQLite*
+**[Daily Brew](https://aysecetin.github.io)** · *Expo, React Native, TypeScript, SQLite* · source is private, walkthrough in my portfolio
 An offline-first habit tracker themed around pour-over coffee. I built the whole app: local SQLite data layer with migrations, background timer and notifications, AdMob with a consent flow, and EAS builds for iOS and Android.
 
 **[DisasterAI](https://github.com/aysecetin/DisasterAI)** · *Python, FastAPI, GeoPandas, React, QLoRA*
