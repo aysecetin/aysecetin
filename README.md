@@ -8,7 +8,7 @@ Management Information Systems graduate (Pamukkale University, June 2026), based
 
 ---
 
-#### What I've built
+#### What I've built 
 
 **[Tickstream](https://github.com/aysecetin/tickstream)** · *Next.js 16, React 19, TypeScript, Zustand* · [live demo](https://tickstream-azure.vercel.app)
 A real-time crypto watchlist that stays smooth under a firehose of price updates. I built a naive version first and measured it (8.5–10 FPS at 1000 msg/s on a 6× slowed CPU), then optimized with per-frame batching and per-row subscriptions: 60 FPS and 19–27 ms latency. The README documents the decisions, a failed experiment and the limitations. CI runs 201 tests.
