@@ -1,37 +1,27 @@
-## Hi, I'm Ayşe 👋
+<div align="center">
 
-I'm a frontend and mobile developer (React, TypeScript, React Native). I build apps end to end: product decisions, interface, code, backend and the store listing. I also make games.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-dark.svg" alt="AYSECETIN, Frontend &amp; mobile developer" width="100%"></picture>
 
-**Open to junior frontend and React Native roles.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-dark.svg" alt="About me, as a git log" width="100%"></picture>
 
-Management Information Systems graduate (Pamukkale University, June 2026), based in Türkiye.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" alt="Tech stack" width="100%"></picture>
 
-**Portfolio:** [aysecetin.github.io](https://aysecetin.github.io) · **LinkedIn:** [ayseecetin](https://www.linkedin.com/in/ayseecetin/)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="GitHub stats" width="49%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Language breakdown" width="49%"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contribution graph and streaks" width="100%"></picture>
 
-## What I've built
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" alt="Projects" width="100%"></picture>
 
-**[Tickstream](https://github.com/aysecetin/tickstream)** · *Next.js 16, React 19, TypeScript, Zustand* · [live demo](https://tickstream-azure.vercel.app)  
-A real-time crypto watchlist that stays smooth under a firehose of price updates. I built a naive version first and measured it (8.5–10 FPS at 1000 msg/s on a 6× slowed CPU), then optimized with per-frame batching and per-row subscriptions: 60 FPS and 19–27 ms latency. The README documents the decisions, a failed experiment and the limitations. CI runs 201 tests.
+<a href="https://github.com/aysecetin/tickstream"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg"><img src="profile/cards/project-0-dark.svg" alt="Tickstream: Real-time crypto watchlist, 60 FPS at 1,000 msg/s" width="49%"></picture></a>
+<a href="https://colorgatespuzzle.com.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-dark.svg" alt="Color Gates Puzzle: Sliding-block puzzle with 10,000 generated levels" width="49%"></picture></a>
+<a href="https://github.com/aysecetin/daily-brew"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img src="profile/cards/project-2-dark.svg" alt="Daily Brew: Offline-first habit tracker themed around coffee" width="49%"></picture></a>
+<a href="https://github.com/aysecetin/DisasterAI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-dark.svg" alt="DisasterAI: Disaster risk scores and an offline Turkish Llama assistant" width="49%"></picture></a>
 
-**[Color Gates Puzzle](https://colorgatespuzzle.com.tr)** · *TypeScript, Next.js, Capacitor, Phaser 3* · iOS build in App Review · source is private  
-A timed sliding-block puzzle with 10,000 levels, inside the app. None of them are stored: a seeded generator builds each level from its number and a solver proves it can be cleared before it is shown. I also made a 0.8 MB HTML5 playable ad from the same game logic ([try the playable ad](https://colorgatespuzzle.com.tr/playable)), and the leaderboard runs on a Linux server I set up myself.
+<a href="https://github.com/aysecetin"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-0-light.svg"><img src="profile/cards/link-0-dark.svg" alt="GitHub" width="23%"></picture></a>
+<a href="https://www.linkedin.com/in/ayseecetin/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img src="profile/cards/link-1-dark.svg" alt="LinkedIn" width="23%"></picture></a>
+<a href="https://aysecetin.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img src="profile/cards/link-2-dark.svg" alt="Portfolio" width="23%"></picture></a>
+<a href="https://medium.com/@aysecetin"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img src="profile/cards/link-3-dark.svg" alt="Medium" width="23%"></picture></a>
 
-**[Daily Brew: Focus & Habits](https://github.com/aysecetin/daily-brew)** · *Expo, React Native, TypeScript, SQLite* · iOS build in App Review · source is private (showcase repo)  
-An offline-first habit tracker themed around pour-over coffee. I built the whole app: local SQLite data layer with migrations, background timer and notifications, AdMob with a consent flow, and EAS builds for iOS and Android.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" alt="git push, everything up-to-date" width="100%"></picture>
 
-**[DisasterAI](https://github.com/aysecetin/DisasterAI)** · *Python, FastAPI, GeoPandas, React, QLoRA*  
-My graduation project, supported by TÜBİTAK 2209-A. It turns GIS layers for earthquake, landslide and flood risk into a score a non-technical resident can understand, explains why the score is what it is, and routes them on foot to the nearest assembly area. The assistant runs offline on a Turkish Llama 8B model I fine-tuned with QLoRA.
-
-**[Sanayi Cep](https://github.com/aysecetin/sanayi-cep)** · *React, TypeScript, Node.js* · [live demo](https://otoparca-bul.vercel.app)  
-A marketplace and shop-management prototype for auto spare-part shops, built during my Pro Yıldız internship. Every purchase is kept as its own stock batch and sales are costed FIFO, so a shop sees its real margin instead of an average.
-
-## Experience
-
-- **Pro Yıldız Yazılım** · Software Intern · Jul–Aug 2026
-- **NewMind AI** · AI Intern, LLM team · Aug–Sep 2025 · retrieval benchmarking, monitoring dashboards, internal tools
-
-## Tools I use most
-
-TypeScript · React Native / Expo · Next.js · Python · Django · PostgreSQL / SQLite · Linux servers
+</div>

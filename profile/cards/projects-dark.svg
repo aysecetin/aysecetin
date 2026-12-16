@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 70" width="1280" height="70" role="img" aria-label="Projects"><style>
+@keyframes pop{0%,4%{opacity:0;transform:scale(.2)}9%,88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+.p{transform-box:fill-box;transform-origin:center;animation:pop 12s infinite both}
+@media (prefers-reduced-motion:reduce){.p{animation:none}}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+</style><rect x=".5" y=".5" width="1279" height="69" rx="14" fill="#140A0B" stroke="#2E1A1C"/><text x="28" y="44" font-size="22" fill="#FBF3EC">$ ls projects/</text></svg>

@@ -1,0 +1,31 @@
+{
+  "username": "aysecetin",
+  "headerName": "AYSECETIN",
+  "role": "Frontend & mobile developer",
+  "location": "Türkiye",
+  "tagline": "React · React Native · TypeScript",
+  "about": [
+    { "msg": "Graduated, Pamukkale University (Management Information Systems)", "date": "Jun 2026", "head": true },
+    { "msg": "Software Intern, Pro Yıldız Yazılım", "date": "Jul 2026" },
+    { "msg": "Sent Daily Brew and Color Gates to App Review", "date": "2026" },
+    { "msg": "AI Intern, NewMind AI (LLM team)", "date": "Aug 2025" }
+  ],
+  "stack": [
+    ["TypeScript", "typescript"], ["React", "react"], ["React Native", "react"], ["Expo", "expo"],
+    ["Next.js", "nextdotjs"], ["Python", "python"], ["Django", "django"], ["PostgreSQL", "postgresql"],
+    ["SQLite", "sqlite"], ["FastAPI", "fastapi"], ["Zustand", "zustand"], ["Phaser", "phaser"],
+    ["Capacitor", "capacitor"], ["Linux", "linux"], ["Git", "git"], ["Node.js", "nodedotjs"]
+  ],
+  "projects": [
+    { "name": "Tickstream", "url": "https://github.com/aysecetin/tickstream", "desc": "Real-time crypto watchlist, 60 FPS at 1,000 msg/s", "lang": "TypeScript", "tags": ["Next.js", "Zustand", "live demo"] },
+    { "name": "Color Gates Puzzle", "url": "https://colorgatespuzzle.com.tr", "desc": "Sliding-block puzzle with 10,000 generated levels", "lang": "TypeScript", "tags": ["Phaser 3", "Capacitor", "playable ad"] },
+    { "name": "Daily Brew", "url": "https://github.com/aysecetin/daily-brew", "desc": "Offline-first habit tracker themed around coffee", "lang": "TypeScript", "tags": ["Expo", "SQLite", "iOS"] },
+    { "name": "DisasterAI", "url": "https://github.com/aysecetin/DisasterAI", "desc": "Disaster risk scores and an offline Turkish Llama assistant", "lang": "Python", "tags": ["FastAPI", "QLoRA", "GIS"] }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/aysecetin", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ayseecetin/", "icon": "linkedin" },
+    { "label": "Portfolio", "url": "https://aysecetin.github.io", "icon": "" },
+    { "label": "Medium", "url": "https://medium.com/@aysecetin", "icon": "medium" }
+  ]
+}
