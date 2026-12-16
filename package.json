@@ -1,0 +1,12 @@
+{
+  "name": "profile-cards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs"
+  },
+  "dependencies": {
+    "simple-icons": "16.41.0"
+  }
+}
